@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Thirumala Boya 
 
-<!--
-**Thirumal-Dev/Thirumal-Dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring AI Developer | CSE Student
 
-Here are some ideas to get you started:
+I'm passionate about Artificial Intelligence,
+Machine Learning and Web Development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+###  Technical Skills
+- Python
+- Java
+- C
+- HTML
+- MySQL
+- MongoDB
+- Git & GitHub
+- AI Tools
+
+###  My Projects
+- Invoice Extractor Agent
+- WikiMentor – AI Learning Companion
+- Face Recognition Attendance System
+- Voice Navigation System
+
+###  Currently Learning
+- Artificial Intelligence
+- Machine Learning
+- Data Structures and Algorithms
+- Full Stack Development
+
+###  Connect With Me
+- LinkedIn: Your LinkedIn URL
+- GitHub: Your GitHub URL
